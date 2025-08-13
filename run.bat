@@ -1,0 +1,1 @@
+%CD%\win-env\Scripts\python.exe text_enhancer.py
